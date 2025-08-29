@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AI Recruiting System Design System - Professional, Modern, AI-Focused */
+
+@layer base {
+  :root {
+    /* Base colors - Clean and professional */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary brand colors - Professional blue */
+    --primary: 224 76% 48%;
+    --primary-foreground: 0 0% 100%;
+    --primary-variant: 224 64% 33%;
+
+    /* Secondary colors - Soft purple accent */
+    --secondary: 256 40% 96%;
+    --secondary-foreground: 224 47% 11%;
+
+    /* Muted colors for subtle elements */
+    --muted: 214 32% 95%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Accent colors - AI-focused purple */
+    --accent: 256 65% 88%;
+    --accent-foreground: 224 47% 11%;
+
+    /* Status colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 48 96% 53%;
+    --warning-foreground: 0 0% 0%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* UI elements */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 224 76% 48%;
+
+    /* AI-specific colors */
+    --ai-primary: 256 76% 58%;
+    --ai-secondary: 290 60% 70%;
+    --ai-accent: 224 100% 85%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(224, 76%, 48%) 0%, hsl(256, 76%, 58%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(256, 40%, 96%) 0%, hsl(224, 100%, 98%) 100%);
+    --gradient-ai: linear-gradient(135deg, hsl(256, 76%, 58%) 0%, hsl(290, 60%, 70%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(224, 100%, 99%) 100%);
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(224 76% 48% / 0.2);
+    --shadow-card: 0 4px 20px -2px hsl(224 76% 48% / 0.08);
+    --shadow-ai: 0 8px 32px -8px hsl(256 76% 58% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode with sophisticated AI theme */
+    --background: 222 47% 5%;
+    --foreground: 224 100% 98%;
+
+    --card: 222 47% 8%;
+    --card-foreground: 224 100% 98%;
+
+    --popover: 222 47% 8%;
+    --popover-foreground: 224 100% 98%;
+
+    --primary: 224 76% 58%;
+    --primary-foreground: 0 0% 0%;
+    --primary-variant: 224 64% 45%;
+
+    --secondary: 222 47% 12%;
+    --secondary-foreground: 224 100% 98%;
+
+    --muted: 222 47% 12%;
+    --muted-foreground: 215 20% 70%;
+
+    --accent: 256 76% 20%;
+    --accent-foreground: 224 100% 98%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 0%;
+    --warning: 48 96% 60%;
+    --warning-foreground: 0 0% 0%;
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 0%;
+
+    --border: 222 47% 15%;
+    --input: 222 47% 15%;
+    --ring: 224 76% 58%;
+
+    --ai-primary: 256 76% 68%;
+    --ai-secondary: 290 60% 80%;
+    --ai-accent: 224 100% 90%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(224, 76%, 58%) 0%, hsl(256, 76%, 68%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(222, 47%, 12%) 0%, hsl(224, 47%, 15%) 100%);
+    --gradient-ai: linear-gradient(135deg, hsl(256, 76%, 68%) 0%, hsl(290, 60%, 80%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(222, 47%, 5%) 0%, hsl(222, 47%, 8%) 100%);
+
+    --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+    --shadow-card: 0 4px 20px -2px hsl(0 0% 0% / 0.3);
+    --shadow-ai: 0 8px 32px -8px hsl(256 76% 68% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background: var(--gradient-subtle);
+  }
+
+  /* Custom component classes using design system */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-ai {
+    background: var(--gradient-ai);
+  }
+
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-ai {
+    box-shadow: var(--shadow-ai);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
